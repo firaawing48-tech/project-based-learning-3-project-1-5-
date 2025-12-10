@@ -1,0 +1,26 @@
+D:\> mkdir myfiles
+D:\> cd myfiles
+D:\myfiles> mkdir documents pictures videos music tugaskuliah
+D:\myfiles> cd tugaskuliah
+D:\myfiles\tugaskuliah> mkdir pancasila statistika pbo so agama
+D:\myfiles\tugaskuliah> cd ..
+D:\myfiles> move D:\myfiles\dokumen.txt D:\myfiles\documents
+1 file(s) moved.
+D:\myfiles> move D:\myfiles\gambar.jpg D:\myfiles\pictures
+1 file(s) moved.
+D:\myfiles> move D:\myfiles\music.mp3 D:\myfiles\music
+1 file(s) moved.
+D:\myfiles> move D:\myfiles\vidio.mp4 D:\myfiles\videos
+1 file(s) moved.
+D:\myfiles> move D:\myfiles\agama1.txt D:\myfiles\tugaskuliah\agama
+        1 file(s) moved.
+D:\myfiles> move D:\myfiles\pancasila1.txt D:\myfiles\tugaskuliah\pancasila
+        1 file(s) moved.
+D:\myfiles> move D:\myfiles\pbo1.txt D:\myfiles\tugaskuliah\pbo
+        1 file(s) moved.
+D:\myfiles> move D:\myfiles\sosi1.txt D:\myfiles\tugaskuliah\so
+        1 file(s) moved.
+D:\myfiles> move D:\myfiles\statistika1.txt D:\myfiles\tugaskuliah\statistika
+        1 file(s) moved.
+
+D:\myfiles>
