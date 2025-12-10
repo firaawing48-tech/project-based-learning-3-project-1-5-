@@ -1,0 +1,6 @@
+C:\Windows\system32> D:
+D:\> mkdir HealthCek
+D:\> systeminfo > D:\HealthCek\SystemInfo.txt
+D:\> chkdsk > D:\HealthCek\CheckDisk.txt
+D:\> tasklist > D:\HealthCek\Tasklist.txt
+D:\>
