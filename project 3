@@ -1,0 +1,7 @@
+@echo off
+echo ====== proses backup dimulai ======
+mkdir "C:\backup\%date%"
+xcopy "D:\Myfiles\tugaskuliah" "C:\backup\%date%" /E /I /Y
+echo ====== memverifikasi folder ======
+dir "C:\backup\%date%"
+pause
