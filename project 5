@@ -1,0 +1,7 @@
+C:\Users\fira> echo @echo off >> startup.bat
+
+C:\Users\fira> echo color 0A >> startup.bat
+
+C:\Users\fira> echo prompt $p$g >> startup.bat
+
+C:\Users\fira> \startup.bat
